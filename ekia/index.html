@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MPLTF5KN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EKIA อี่เกีย — คาเฟ่หน้าถ้ำ ภูผาม่าน | EKIA group</title>
+<meta name="description" content="EKIA group · EKIA อี่เกีย คาเฟ่หน้าถ้ำที่ภูผาม่าน ขอนแก่น กาแฟ Signature และจุดชมค้างคาวบินออกจากถ้ำยามเย็น เปิดทุกวัน">
+<meta name="theme-color" content="#284B35">
+<link rel="icon" href="../img/ekia-cafe.png">
+<link rel="stylesheet" href="../fonts.css">
+<script src="../group.js" defer></script>
+<style>
+/* EKIA group */
+:root{
+  --ink-2:var(--ink); --paper:var(--white);
+  --text:var(--ink); --muted:#445249; --on-dark:var(--white); --on-dark-muted:var(--mint); --on-dark-faint:var(--mint);
+  --line:#ccd8ce; --line-dark:#64836d;
+  --wrap:1240px; --gutter:clamp(22px,5vw,88px); --header:82px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header)}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.8 var(--body);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.24em}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+::selection{background:var(--mint);color:var(--ink)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{margin:0 0 16px;font:700 13px/1.6 var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--forest);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:36px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--mint)}
+h1,h2,h3{font-family:var(--body);font-weight:700;line-height:1.4;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.5vw,44px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 26px;border-radius:99px;font:700 15px var(--body);text-decoration:none;border:1px solid var(--mint);color:var(--ink);background:var(--mint);transition:background .2s,color .2s}
+.btn:hover{background:var(--on-dark);border-color:var(--on-dark)}
+.btn-line{background:transparent;color:var(--on-dark)}
+.btn-line:hover{color:var(--ink)}
+.dark{background:var(--forest);color:var(--on-dark)}
+.icon{width:20px;height:20px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* navigation */
+.site-header{position:fixed;inset:0 0 auto;z-index:50;color:var(--forest);background:white}
+.site-header.scrolled{box-shadow:0 2px 10px #0d120910}
+.nav{width:100%;padding-inline:var(--gutter);display:grid;align-items:center;grid-template-columns:1fr auto 1fr;gap:24px}
+.nav{height:var(--header);border-bottom:1px solid var(--line)}
+.logo{display:inline-flex;align-items:center;text-decoration:none;width:fit-content;font:700 17px var(--body);letter-spacing:.1em}
+.logo img{width:80px;height:auto}
+.menu{display:flex;align-items:center;gap:clamp(18px,2vw,36px);font-size:16px}
+.menu a{text-decoration:none;padding:10px 0}
+.menu a[aria-current]{text-decoration:underline;text-underline-offset:.5em}
+.burger[aria-expanded="true"] path{d:path("M5 5L19 19M5 19L19 5")}
+.menu a:hover,.menu a[aria-current]{color:var(--ink)}
+.nav .btn{justify-self:end;border-color:rgb(246 238 225 / 72%);min-height:44px;padding:0 21px}
+.nav .btn .icon{width:17px}
+.burger{display:none;background:none;border:0;color:inherit;width:44px;height:44px;padding:8px}
+.burger .icon{width:28px;height:28px}
+
+/* Café cover */
+.hero{position:relative;overflow:clip;isolation:isolate;display:grid;align-items:center;min-height:clamp(580px,78svh,950px);margin-top:var(--header);background:var(--mint);color:var(--forest);touch-action:pan-y pinch-zoom}
+.hero>img,.hero::before{position:absolute;right:0;bottom:0;width:51%;height:100%;z-index:-2;object-fit:cover;object-position:77% 48%}
+.hero>img[data-slide="0"]{object-position:31% 36%;transform-origin:right center;transform:scale(1.3);clip-path:inset(11.53846% 0 11.53846% 23.07692%)}
+.hero>img[data-slide="1"]{object-position:50% 65%}
+.hero>img[data-slide="2"]{object-position:50% 35%}
+.hero>img[data-slide="3"]{object-position:50% 67%}
+.hero::before{content:"";z-index:-1;height:30%;background:linear-gradient(transparent,rgb(13 18 9 / 68%))}
+.hero-body{padding:64px 2vw 64px 6vw;width:49%}
+.place,.hours{display:flex;align-items:center;width:fit-content;text-decoration:none;font-size:17px;gap:13px}
+.place:hover span{text-decoration:underline}
+.ridge{display:block;width:78px}
+.hero h1{font:700 clamp(44px,4.8vw,98px)/1.25 var(--body);margin:28px 0 10px;letter-spacing:-.025em}
+.motto{margin:0 0 36px;font-size:clamp(17px,1.5vw,26px)}
+.hours{margin:0;gap:7px;font-variant-numeric:tabular-nums}
+.hours .icon{margin-right:4px}
+.hero-actions{display:flex;gap:12px;margin-top:24px}
+.hero-actions .btn,.nav .btn{background:var(--forest);color:white;border-color:var(--forest)}
+.hero-actions .btn{min-height:52px;font-size:16px}
+.hero-actions .btn-line{background:transparent;color:var(--forest)}
+.hero-actions .btn:hover,.nav .btn:hover{background:var(--ink);color:white}
+.photos{position:absolute;bottom:32px;right:3vw;display:flex;align-items:center;gap:12px;color:white}
+.photos button,.viewer button{display:grid;place-items:center;width:46px;height:46px;color:inherit;background:rgb(13 18 9 / 30%);border:1px solid #fffc;border-radius:50%;transition:background .25s,color .25s}
+.photos button:hover,.viewer button:hover{background:var(--on-dark);color:var(--ink)}
+.count{display:flex;align-items:center;gap:12px;font:400 15px var(--body);font-variant-numeric:tabular-nums;letter-spacing:.08em;margin-right:12px}
+.count i{display:block;width:clamp(52px,6vw,112px);height:1px;background:#fff7}
+.count i::before{content:"";display:block;height:2px;width:var(--progress,25%);background:white;transition:width .25s}
+@media(max-width:960px){
+  .hero-body{padding-inline:4vw 2vw}
+  .hero-actions .btn{padding:0 14px;font-size:15px}
+}
+@media(max-width:760px){
+  .hero{--photo-height:clamp(245px,42svh,420px);min-height:0;padding-top:var(--photo-height)}
+  .hero>img,.hero::before{width:100%;height:var(--photo-height);top:0;bottom:auto}
+  .hero::before{background:linear-gradient(transparent 60%,#0d1209a6)}
+  .hero-body{padding:30px var(--gutter) 36px;width:100%}
+  .hero h1{font-size:clamp(36px,10vw,52px);margin:18px 0 4px}
+  .motto{margin-bottom:18px}
+  .place,.hours{font-size:15px}
+  .place .ridge{width:64px}
+  .hero-actions{gap:10px;margin-top:20px}
+  .hero-actions .btn{min-height:49px;font-size:15px;gap:6px;flex:1 0 auto;padding:0 8px}
+  .photos{top:calc(var(--photo-height) - 64px);gap:10px;left:var(--gutter);right:var(--gutter);bottom:auto}
+  .count{margin-right:auto}
+  .count i{width:18vw}
+}
+@media(max-width:355px){.hero-actions .btn{font-size:14px;padding:0 5px}}
+
+/* sections */
+.pad{padding-block:clamp(72px,6.3vw,104px)}
+#highlights .pad{padding-block:clamp(52px,5vw,88px)}
+#menu-list .pad{padding-top:48px}
+#menu-list .pad::before{content:"";display:block;height:1px;background:var(--line);margin:-48px 0 48px}
+.head-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;margin-bottom:36px}
+.head-row p.lead{margin:0;color:var(--muted);max-width:480px}
+
+/* must try */
+.all-menu{font-weight:700;padding:10px 0;color:var(--forest);text-underline-offset:6px;text-decoration-thickness:1px}
+.paper{background:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.card{margin:0;display:flex;flex-direction:column;gap:16px}
+.card .ph{position:relative}
+.card .zoom{height:auto}
+.card img{width:100%;height:400px;object-fit:cover;transition:transform .6s ease}
+
+.tag{position:absolute;top:20px;left:20px;background:var(--ink);color:var(--mint);font-family:var(--body);font-size:13px;font-weight:700;letter-spacing:.24em;padding:5px 12px}
+.card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.card figcaption span:first-child{font-family:var(--body);font-weight:700;font-size:22px}
+.card .price{font-family:var(--body);font-weight:700;font-size:20px;color:var(--forest);white-space:nowrap}
+
+/* bats */
+.split{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(36px,5vw,72px)}
+.split>*{min-width:0}
+.bats-text{flex:1 1 440px;display:flex;flex-direction:column;gap:22px}
+.bats-text p.body{margin:0;color:var(--on-dark-muted);font-size:18px;max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:40px;border-top:1px solid var(--line-dark);padding-top:24px;margin-top:6px}
+.facts small{display:block;font-size:14px;letter-spacing:.04em;color:var(--on-dark-faint)}
+.facts b{font-family:var(--body);font-weight:700;font-size:22px;color:var(--mint)}
+.bats-video{flex:0 1 380px;margin:0 auto;width:100%}
+.bats-video video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink-2)}
+
+/* story */
+.story-img{flex:1 1 420px;overflow:clip}
+.story-img img[src="../img/founders.jpg"]{transform:scale(1.14);transform-origin:bottom center}
+.story-img img{width:100%;height:540px;object-fit:cover;object-position:center 30%}
+.story-text{flex:1 1 440px;display:flex;flex-direction:column;gap:20px}
+.story-text p{margin:0;color:var(--text)}
+.story-text blockquote{margin:12px 0 0;font-family:var(--body);font-weight:400;font-size:24px;line-height:1.6;color:var(--forest);border-left:2px solid var(--forest);padding-left:22px}
+.letters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:44px;text-align:center}
+.letters div{padding:24px 3px 0;line-height:1.45}
+.letters b{display:block;font-family:var(--body);font-weight:700;font-size:72px;line-height:1;color:var(--forest)}
+.letters p{margin:10px 0 0;font-family:var(--body);font-weight:700;font-size:22px}
+.letters span{color:var(--muted);font-size:15px}
+
+/* menu */
+.menu-grid{display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,72px);align-items:flex-start}
+.menu-list{flex:2 1 480px;min-width:0;display:flex;flex-direction:column;gap:48px}
+.group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.group-head h3{font-family:var(--body);font-weight:700;font-size:30px}
+.group-head span{font-size:14px;color:var(--muted)}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;line-height:1.45;border-bottom:1px dashed var(--line)}
+.item p{margin:0}.item .en{font-family:var(--body);font-weight:700;font-size:21px}.item .th{font-size:16px;color:var(--muted)}
+.item .p{font-family:var(--body);font-weight:700;font-size:18px;color:var(--forest);white-space:nowrap}
+.non-coffee{background:var(--forest);color:var(--on-dark);padding:30px 32px;border:1px solid var(--mint);outline:1px solid var(--forest);outline-offset:4px}
+.non-coffee h3{color:var(--on-dark);font-size:24px;margin-bottom:6px}
+.non-coffee p{margin:0;color:var(--on-dark-muted)}
+.menu-photos{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.menu-photos img{width:100%;object-fit:cover}
+
+.menu-photos img:first-child{aspect-ratio:1}
+.menu-photos img:last-child{aspect-ratio:1;object-position:center 66%}
+
+/* gallery */
+.albums{display:flex;gap:clamp(14px,3vw,40px);margin:0 0 26px;border-bottom:1px solid var(--line)}
+.albums button{font:700 17px var(--body);border:0;border-bottom:2px solid transparent;color:var(--muted);background:none;padding:8px 0;min-height:46px;margin-bottom:-1px}
+.albums button[aria-pressed="true"],.albums button:hover{border-color:var(--forest);color:var(--ink)}
+.gal[hidden]{display:none}
+@media(max-width:680px){
+  .albums{gap:10px;justify-content:space-between;margin-bottom:18px}
+  .albums button{font-size:clamp(13px,3.65vw,16px)}
+}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+#cafe{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal>*{aspect-ratio:4/5}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+@media(max-width:760px){
+  #cafe,.gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gal:not(#cafe)>:first-child{grid-column:1/-1;aspect-ratio:1.5}
+  #food>:first-child,#food>:first-child img{object-position:center 70%}
+  #season>:first-child,#season>:first-child img{object-position:center 51%}
+}
+
+/* visit */
+.visit-text{flex:1 1 440px;display:flex;flex-direction:column;gap:30px}
+.info{margin:0;display:grid;grid-template-columns:110px 1fr;gap:18px 20px;border-top:1px solid var(--line-dark);padding-top:26px}
+.info dt{color:var(--on-dark-faint);font-size:14px;letter-spacing:.02em;padding-top:4px}
+.info dd{margin:0;color:var(--on-dark)}
+.visit-img{flex:1 1 440px}
+.visit-img img{width:100%;height:540px;object-fit:cover;object-position:center 48%}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Photo viewer */
+.zoom{display:block;position:relative;padding:0;border:none;background:none;width:100%;height:100%;overflow:hidden;cursor:zoom-in;color:var(--on-dark)}
+.zoom:focus-visible{outline-color:var(--forest);outline-offset:2px}
+.zoom::after{content:"";position:absolute;bottom:14px;right:14px;width:30px;height:30px;background:rgb(21 15 11 / 58%) center/18px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6'/%3E%3C/svg%3E");border-radius:50%;opacity:.85}
+.zoom img{transition:transform .45s}
+.zoom:hover img{transform:scale(1.04)}
+.tag{pointer-events:none}
+html:has(.viewer[open]){overflow:hidden}
+.viewer{padding:0;background:transparent;color:var(--on-dark);border:0;max-width:none;max-height:none;width:100%;height:100%;overscroll-behavior:contain}
+.viewer[open]{display:grid;place-items:center;align-content:center;gap:14px;padding:68px 16px 16px}
+.viewer::backdrop{background:rgb(15 10 7 / 96%)}
+.viewer img{width:100%;max-height:calc(100dvh - 180px);object-fit:contain;touch-action:pan-y pinch-zoom}
+.viewer .close{position:absolute;top:12px;right:16px}
+.viewer-bar{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;width:min(100%,550px);text-align:center}
+.viewer-bar p{font-size:16px;line-height:1.4;margin:0}
+.viewer-bar .prev svg{transform:rotate(180deg)}
+
+/* group and footer */
+.brands{background:var(--paper);text-align:center}
+.brands .ridge{color:var(--forest);width:112px;margin:0 auto 22px}
+.brands .eyebrow{justify-content:center;margin-bottom:10px;text-transform:none}
+.brands .eyebrow::after{content:"";background:currentColor;height:1px;width:36px}
+.brand-list{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:52px 0 0;padding:38px 0;border-block:1px solid var(--line)}
+.brand-list a{display:grid;place-items:center;min-height:120px}
+.brand-list a:is(:hover,:focus-visible){box-shadow:inset 0 -3px var(--forest)}
+.brand-list li+li{border-left:1px solid var(--line)}
+.brand-list img{width:128px;height:auto}
+.brand-list li:nth-child(2) img{width:86px}
+.brand-list li:last-child img{width:164px}
+footer{background:var(--ink-2);color:var(--on-dark-muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-top:46px;padding-bottom:46px}
+footer p{margin:0}
+footer a:hover{color:var(--mint)}
+.mascot{width:145px;padding:18px;background:white;height:auto;margin-bottom:12px}
+.info dd{min-width:0;overflow-wrap:anywhere}
+.info a:hover{color:var(--mint)}
+@media (max-width:1070px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split,.menu-grid{gap:44px}
+  .card img{height:clamp(270px,50vw,450px)}
+}
+@media (max-width:960px){
+  :root{--header:72px}
+  .nav{grid-template-columns:1fr auto auto;gap:14px}
+  .burger{display:grid;place-items:center;grid-column:3;grid-row:1;margin-right:-8px}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:white;padding:8px var(--gutter) 24px;border-bottom:1px solid var(--line-dark);max-height:calc(100dvh - var(--header));overflow:auto}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .pad{padding-block:60px}
+  .story-img img,.visit-img img{height:420px}
+  .letters{margin-top:32px}
+  .menu-photos{display:grid;grid-template-columns:1fr 1fr}
+  .menu-photos img{height:350px}
+}
+@media (max-width:680px){
+  .wrap{padding-inline:var(--gutter)}
+  .nav .btn{font-size:14px;padding:0 14px;min-height:44px;gap:5px}
+  .logo{font-size:18px}
+  .logo img{width:74px}
+  .head-row{margin-bottom:24px;gap:9px}
+  .eyebrow{margin-bottom:12px}
+  .hero-actions .btn .icon{width:17px}
+  .cards{gap:26px 14px}
+  .card img{height:60vw}
+  .card figcaption{gap:2px;flex-direction:column;flex:1}
+  .card figcaption span:first-child{font-size:19px;line-height:1.5}
+  .tag{top:10px;left:10px;font-size:12px}
+  .facts{gap:22px}
+  .facts b{font-size:18px}
+  .story-img img,.visit-img img{height:min(110vw,420px)}
+  .letters div{padding:18px 1px 0}
+  .letters b{font-size:clamp(32px,10vw,52px)}
+  .letters p{font-size:clamp(11px,3.12vw,18px);margin:6px 0 4px}
+  .letters span{display:block;font-size:clamp(12px,3.15vw,15px);text-wrap:balance}
+  .group-head{flex-wrap:wrap;gap:3px 12px}
+  .menu-photos{gap:9px}
+  .menu-photos img{height:60vw}
+  .info{grid-template-columns:75px minmax(0,1fr);gap:16px 12px}
+  .actions .btn{flex:1 0 100%}
+  .brand-list{padding:12px 0;margin-top:22px}
+  .brand-list a{min-height:80px}
+  .brand-list img{width:min(19vw,104px)}
+  .brand-list li:nth-child(2) img{width:min(15vw,78px)}
+  .brand-list li:last-child img{width:min(23vw,136px)}
+  footer .wrap{flex-direction:column;text-align:center}
+}
+@media (max-width:370px){
+  :root{--gutter:16px}
+  .nav{gap:7px}
+  .nav .btn .icon{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 24 24">
+    <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
+  </symbol>
+  <symbol id="ridge" viewBox="0 0 160 55">
+    <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m3 42 20-8 8 1 15-8 7 1 9-4 15 7 9-4 5 1 11-6 8-1 5-3 13 10 6 1 8 6 15 6M43 42l23-7 11-4m8 11 17-11 13-13M35 47h91m-71 5h53"/>
+      <path d="M66 25a14 14 0 0 1 28 0M80 6V1M69 9l-3-5M61 17l-5-3M91 9l3-5M99 17l5-3"/>
+    </g>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+</svg>
+<header class="site-header">
+  <nav class="nav" aria-label="เมนูหลัก">
+    <a class="logo" href="../" aria-label="กลับหน้าแรก EKIA group"><img src="../img/ekia-cafe.png" alt="EKIA Café" width="360" height="199"></a>
+    <button class="burger" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="menu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+    </button>
+    <div class="menu" id="menu">
+      <a href="#menu-list">เมนู</a>
+      <a href="#bats">ชมค้างคาว</a>
+      <a href="#story">เรื่องของเรา</a>
+      <a href="#vibe">บรรยากาศ</a>
+      <a href="#visit">ติดต่อ</a>
+      <a href="#brands">เปลี่ยนแบรนด์</a>
+    </div>
+    <a class="btn btn-line" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>ดูแผนที่</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top" aria-label="อี่เกีย ภูผาม่าน">
+  <img data-slide="0" src="../img/ekia-3359.webp" fetchpriority="high" alt="หน้าร้านไม้ EKIA ตกแต่งด้วยโบสีแดงและต้นคริสต์มาส ริมบึงที่ภูผาม่าน">
+  <div class="hero-body">
+    <a href="#visit" class="place">
+      <svg class="ridge" viewBox="0 0 160 55" aria-hidden="true"><use href="#ridge"/></svg>
+      <span>อี่เกีย · <span>ภูผาม่าน ขอนแก่น</span></span>
+    </a>
+    <h1>จิบกาแฟหน้าถ้ำ<br>ที่ภูผาม่าน</h1>
+    <p class="motto" lang="en">A Place to Slow Down.</p>
+    <p class="hours"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>เปิดทุกวัน <span>10.00–22.00 น.</span></p>
+    <div class="hero-actions">
+      <a class="btn" href="#menu-list">ดูเมนูเครื่องดื่ม<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="btn btn-line" href="#bats"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l13-8z"/></svg>ชมค้างคาว</a>
+    </div>
+  </div>
+  <div class="photos" role="group" aria-label="ภาพบรรยากาศร้าน">
+    <div class="count" aria-live="polite" aria-atomic="true"><span>01</span><i></i><span>04</span></div>
+    <button type="button" aria-label="ภาพก่อนหน้า"><svg class="icon" aria-hidden="true"><use href="#arrow" transform="rotate(180 10 10)"/></svg></button>
+    <button type="button" aria-label="ภาพถัดไป"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+</section>
+
+<section class="paper" id="highlights" aria-labelledby="must">
+  <div class="wrap pad">
+    <div class="head-row">
+      <div>
+        <p class="eyebrow">เมนูแนะนำ</p>
+        <h2 id="must">แก้วโปรดของคนภูผาม่าน</h2>
+      </div>
+      <a href="#menu-list" class="all-menu">ดูเมนูและราคา ↓</a>
+    </div>
+    <div class="cards">
+      <figure class="card">
+        <div class="ph"><img src="../img/americano.jpg" alt="Iced Americano Shake" loading="lazy"><span class="tag">Signature</span></div>
+        <figcaption><span>Iced Americano Shake</span><span class="price">70 บาท</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="ph"><img src="../img/matcha-orange.jpg" alt="มัทฉะ" loading="lazy"></div>
+        <figcaption><span>มัทฉะ</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="ph"><img src="../img/peach-soda.jpg" alt="เครื่องดื่มผลไม้" loading="lazy"></div>
+        <figcaption><span>เครื่องดื่มผลไม้</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="ph"><img src="../img/milk-drinks.jpg" alt="นมเย็นและสตรอว์เบอร์รี" loading="lazy"></div>
+        <figcaption><span>นมเย็น &amp; สตรอว์เบอร์รี</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="menu-list">
+  <div class="wrap pad">
+    <p class="eyebrow">รายการเครื่องดื่ม</p>
+    <h2 style="margin-bottom:32px">เมนูและราคา</h2>
+    <div class="menu-grid">
+      <div class="menu-list">
+        <div id="menu-groups" style="display:flex;flex-direction:column;gap:30px">
+          <div>
+            <div class="group-head"><h3>Signature Coffee</h3><span>เมนูประจำร้าน</span></div>
+            <div class="item"><div><p class="en">Iced Americano Shake</p><p class="th">อเมริกาโน่เย็นเขย่า</p></div><p class="p">70 บาท</p></div>
+          </div>
+          <div>
+            <div class="group-head"><h3>Everyday Coffee</h3><span>ดื่มได้ทุกวัน</span></div>
+            <div class="item"><div><p class="en">Iced Americano</p><p class="th">อเมริกาโน่เย็น</p></div><p class="p">50 บาท</p></div>
+          </div>
+          <div>
+            <div class="group-head"><h3>Fusion Coffee</h3><span>อเมริกาโน่ผสมรสชาติใหม่</span></div>
+            <div class="item"><div><p class="en">Americano Honey Lemon</p><p class="th">อเมริกาโน่ น้ำผึ้งมะนาว</p></div><p class="p">75 บาท</p></div>
+            <div class="item"><div><p class="en">Americano Orange</p><p class="th">อเมริกาโน่ ส้ม</p></div><p class="p">75 บาท</p></div>
+            <div class="item"><div><p class="en">Americano Coconut Syrup</p><p class="th">อเมริกาโน่ ไซรัปมะพร้าว</p></div><p class="p">80 บาท</p></div>
+            <div class="item"><div><p class="en">Americano Mint</p><p class="th">อเมริกาโน่ มินต์</p></div><p class="p">70 บาท</p></div>
+            <div class="item"><div><p class="en">Americano Cold Foam</p><p class="th">อเมริกาโน่ โคลด์โฟม</p></div><p class="p">70 บาท</p></div>
+          </div>
+        </div>
+        <div class="non-coffee">
+          <h3>ไม่ดื่มกาแฟก็มีให้เลือก</h3>
+          <p>มัทฉะ ชาไทย อัญชัน นมสตรอว์เบอร์รี และโซดาผลไม้</p>
+        </div>
+      </div>
+      <div class="menu-photos">
+        <img src="../img/coffee-bar.webp" alt="ป้ายอี่เกียเหนือเคาน์เตอร์ชงกาแฟ" loading="lazy">
+        <img src="../img/orange-drink.jpg" alt="เครื่องดื่มเย็นแต่งด้วยส้มฝานในแก้วอี่เกีย" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="bats">
+  <div class="wrap pad split">
+    <div class="bats-text">
+      <img class="mascot" src="../img/ekia-cafe.png" alt="EKIA" width="360" height="199" loading="lazy">
+      <p class="eyebrow">KING OF BAT</p>
+      <h2>นั่งจิบกาแฟ<br>ดูฝูงค้างคาวบินออกจากถ้ำ</h2>
+      <p class="body">ทุกเย็น ฝูงค้างคาวจะบินออกจากถ้ำเป็นสายยาวผ่านท้องฟ้าเหนือหลังคาร้าน นั่งดูได้จากที่นั่งของอี่เกียเลย ไม่ต้องเดินไปไหน</p>
+      <div class="facts">
+        <div><small>เวลาแนะนำ · <span>ทุกเย็น</span></small><b>17:30–18:30 น.</b></div>
+        <div><small>จุดชม</small><b>ลานหน้าร้าน</b></div>
+      </div>
+    </div>
+    <div class="bats-video">
+      <video src="../img/bats.mp4" poster="../img/bats-poster.jpg" muted loop playsinline controls preload="none" aria-label="วิดีโอฝูงค้างคาวบินเป็นสายเหนือภูเขาภูผาม่าน"></video>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap pad">
+    <div class="split">
+      <div class="story-img"><img src="../img/founders.jpg" alt="ผู้ก่อตั้ง EKIA หน้าผนังไม้ร้านที่ภูผาม่าน" loading="lazy"></div>
+      <div class="story-text">
+        <p class="eyebrow">เรื่องของเรา · EST. 1 NOV 2024</p>
+        <h2>จากคนภูผาม่าน<br>ถึงทุกคนที่แวะมา</h2>
+        <p>อี่เกียก่อตั้งโดย คุณณัฐฐา (นิต้า) และ คุณนริน (น้อย) เปิดร้านเมื่อวันที่ 1 พฤศจิกายน 2024 ที่อำเภอภูผาม่าน จังหวัดขอนแก่น</p>
+        <p>ค้างคาวที่บินผ่านแนวเขาทุกเย็นเป็นสัญลักษณ์ของอี่เกีย เราอยากให้ที่นี่เป็นมุมสงบสำหรับจิบกาแฟ ชมธรรมชาติ และใช้เวลากับตัวเอง</p>
+        <blockquote style="white-space:pre-line">“คุณภาพและประสบการณ์ที่ดี
+คือ หัวใจของอี่เกีย”</blockquote>
+      </div>
+    </div>
+    <div class="letters">
+      <div><b>E</b><p>Eternity</p><span>ความยั่งยืน</span></div>
+      <div><b>K</b><p>King of Bat</p><span>ราชาค้างคาวแห่งภูผาม่าน</span></div>
+      <div><b>I</b><p>Impression</p><span>ความประทับใจ</span></div>
+      <div><b>A</b><p>Affection</p><span>ความผูกพัน</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="vibe">
+  <div class="wrap pad">
+    <div class="head-row">
+      <div>
+        <p class="eyebrow">บรรยากาศ</p>
+        <h2>บ้านไม้ ริมบึง ใต้เงาภูเขา</h2>
+      </div>
+      <p class="lead">ผนังไม้เก่า หลังคาสังกะสี โคมไฟสาน และหน้าต่างบานใหญ่มองเห็นบึงน้ำกับภูผาม่าน นั่งชิลหรือเปิดโน้ตบุ๊กทำงานได้ทั้งวัน</p>
+    </div>
+    <div class="albums" role="group" aria-label="เลือกชุดภาพ">
+      <button type="button" aria-controls="cafe" aria-pressed="true">มุมต่าง ๆ ในร้าน</button>
+      <button type="button" aria-controls="food" aria-pressed="false">เครื่องดื่ม</button>
+      <button type="button" aria-controls="season" aria-pressed="false">ช่วงเทศกาล</button>
+    </div>
+    <div class="gal" id="cafe">
+      <img src="../img/counter.jpg" alt="เคาน์เตอร์บล็อกแก้วใต้ป้ายอี่เกีย" loading="lazy">
+      <img src="../img/corner.jpg" alt="มุมนั่งเล่นข้างประตูไม้สีฟ้า" loading="lazy">
+      <img src="../img/ekia-courtyard.webp" alt="โต๊ะกลางแจ้งใต้ร่มไม้ในลานหน้าร้าน" loading="lazy">
+      <img src="../img/sign.jpg" alt="ที่นั่งใต้ป้ายที่นี่ภูผาม่าน" loading="lazy">
+    </div>
+    <div class="gal" id="food" hidden>
+      <img src="../img/lake-drinks.jpg" alt="เครื่องดื่มสามสีบนขอบหน้าต่างริมบึง" loading="lazy">
+      <img src="../img/coffee-and-tea.webp" alt="กาแฟและชาเย็นบนโต๊ะกลางแจ้ง" loading="lazy">
+      <img src="../img/matcha.jpg" alt="มัทฉะสี่แบบบนถาดไม้" loading="lazy">
+    </div>
+    <div class="gal" id="season" hidden>
+      <img src="../img/evening-lights.webp" alt="ไฟประดับและโบแดงที่ป้ายหน้าร้านยามเย็น" loading="lazy">
+      <img src="../img/lakeside-bow.webp" alt="โบแดงข้างหน้าต่างที่มองเห็นบึง" loading="lazy">
+      <img src="../img/festive-courtyard.webp" alt="ต้นคริสต์มาสกับไม้เท้าลายลูกกวาดข้างลานนั่งเล่น" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="visit">
+  <div class="wrap pad split">
+    <div class="visit-text">
+      <div>
+        <p class="eyebrow">ติดต่อและเดินทาง</p>
+        <h2>แวะมาที่อี่เกีย</h2>
+      </div>
+      <dl class="info">
+        <dt>ที่อยู่</dt><dd><span>EKIA อี่เกีย (Phuphaman)</span><br><span>69 ถ้ำค้างคาว ต.ถ้ำค้างคาว อ.ภูผาม่าน จ.ขอนแก่น</span></dd>
+        <dt>เวลาเปิด</dt><dd>เปิดทุกวัน <span>10.00–22.00 น.</span></dd>
+        <dt>โทร</dt><dd><a href="tel:0964927579">096 492 7579</a></dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">EKIA อี่เกีย</a></dd>
+        <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@ekia2567?_r=1&amp;_t=ZS-9BHvVs0csaq">@ekia2567</a></dd>
+      </dl>
+      <div class="actions">
+        <a class="btn" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">เปิด Google Maps</a>
+        <a class="btn btn-line" href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">ติดตามบน Facebook</a>
+      </div>
+    </div>
+    <div class="visit-img"><img src="../img/night-front-terrace.webp" alt="ทางเข้าร้านอี่เกียและม้านั่งไม้ในช่วงเย็น" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="brands" id="brands" aria-labelledby="brands-title">
+  <div class="wrap pad">
+    <svg class="ridge" viewBox="0 0 160 55" aria-hidden="true"><use href="#ridge"/></svg>
+    <p class="eyebrow">EKIA group</p>
+    <h2 id="brands-title">เลือกแบรนด์</h2>
+    <ul class="brand-list">
+      <li><a href="#top" aria-current="page" aria-label="EKIA กลับด้านบน"><img src="../img/ekia-cafe.png" alt="EKIA Café" width="360" height="199"></a></li>
+      <li><a href="../phakhao/"><img src="../img/pha-khao-logo.png" alt="พะเข้า by EKIA" width="360" height="331"></a></li>
+      <li><a href="../vupha/"><img src="../img/vupha.png" alt="VUPHA — WHERE SILENCE SPEAKS" width="966" height="396"></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="กลับหน้าแรก EKIA group">THE EKIA GROUP</a>
+    <p>© 2026 EKIA group · ภูผาม่าน ขอนแก่น · ekia.co.th</p>
+    <a href="#top">กลับขึ้นด้านบน ↑</a>
+  </div>
+</footer>
+
+<dialog class="viewer" aria-label="ดูภาพขนาดใหญ่">
+  <button type="button" class="close" aria-label="ปิดภาพ" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <img alt="">
+  <div class="viewer-bar">
+    <button type="button" class="prev" aria-label="ภาพก่อนหน้า"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <p aria-live="polite"></p>
+    <button type="button" class="next" aria-label="ภาพถัดไป"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var header=document.querySelector('.site-header');
+  var burger=document.querySelector('.burger'), menu=document.getElementById('menu');
+  function setMenu(open){
+    menu.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',String(open));
+    burger.setAttribute('aria-label',open?'ปิดเมนู':'เปิดเมนู');
+  }
+  burger.addEventListener('click',function(){setMenu(!menu.classList.contains('open'));});
+  document.addEventListener('click',function(e){
+    if(menu.classList.contains('open')&&!burger.contains(e.target)) setMenu(false);
+  });
+  header.addEventListener('focusout',function(e){
+    if(e.relatedTarget&&!header.contains(e.relatedTarget)) setMenu(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus();}
+  });
+  window.matchMedia('(max-width:960px)').addEventListener('change',function(){setMenu(false);});
+  var links=menu.querySelectorAll('a');
+  var sections=document.querySelectorAll('main > section');
+  var activeSection;
+  function updateHeader(){
+    header.classList.toggle('scrolled',window.scrollY>20);
+    var currentSection='';
+    var headerHeight=header.offsetHeight;
+    sections.forEach(function(section){
+      if(section.getBoundingClientRect().top<=headerHeight+50) currentSection=section.id;
+    });
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-1) currentSection='brands';
+    if(currentSection==='highlights') currentSection='menu-list';
+    if(activeSection===currentSection) return;
+    activeSection=currentSection;
+    links.forEach(function(link){
+      if(link.hash==='#'+currentSection) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',updateHeader,{passive:true});
+  window.addEventListener('resize',updateHeader);
+  window.addEventListener('load',updateHeader);
+
+  var hero=document.querySelector('.hero>img');
+  var slides=[
+    {src:hero.src,alt:hero.alt},
+    {src:'../img/laptop.jpg',alt:'มุมทำงานกับเครื่องดื่มที่หน้าต่างริมบึง'},
+    {src:'../img/bats-roof.jpg',alt:'ฝูงค้างคาวบินเหนือหลังคาร้านอี่เกียยามเย็น'},
+    {src:'../img/night-front.jpg',alt:'แสงไฟหน้าเคาน์เตอร์อี่เกียกับท้องฟ้าสีน้ำเงินยามค่ำ'}
+  ];
+  var current=0;
+  var count=document.querySelector('.count');
+  function showSlide(index){
+    current=(index+slides.length)%slides.length;
+    var source=slides[current];
+    hero.dataset.slide=current;
+    hero.src=source.src;
+    hero.alt=source.alt;
+    count.firstElementChild.textContent=String(current+1).padStart(2,'0');
+    count.style.setProperty('--progress',100*(current+1)/slides.length+'%');
+  }
+  count.lastElementChild.textContent=String(slides.length).padStart(2,'0');
+  var video=document.querySelector('.bats-video video');
+  // Start the muted video only on first view. Keep the native playback controls.
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var seen=false;
+    var videoObserver=new IntersectionObserver(function(entries){
+      var visible=entries[0].isIntersecting;
+      if(!visible) video.pause();
+      else if(!seen){
+        seen=true;
+        video.play().catch(function(){ /* Playback can require a tap. */ });
+      }
+    },{threshold:0});
+    videoObserver.observe(video);
+  }
+  document.querySelectorAll('.photos button').forEach(function(button,i){
+    button.addEventListener('click',function(){showSlide(current+(i?1:-1));});
+  });
+
+  // Let vertical scrolling and pinch zoom stay native.
+  function onSwipe(element,step){
+    var start;
+    element.addEventListener('touchstart',function(e){
+      start=e.touches.length===1?e.touches[0]:null;
+    },{passive:true});
+    element.addEventListener('touchend',function(e){
+      if(!start) return;
+      var dx=e.changedTouches[0].clientX-start.clientX;
+      var dy=e.changedTouches[0].clientY-start.clientY;
+      start=null;
+      if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5) step(dx>0?-1:1);
+    },{passive:true});
+  }
+  onSwipe(document.querySelector('.hero'),function(step){showSlide(current+step);});
+
+  var albums=document.querySelectorAll('.albums button');
+  albums.forEach(function(button){
+    button.addEventListener('click',function(){
+      albums.forEach(function(option){
+        option.setAttribute('aria-pressed',String(option===button));
+        document.getElementById(option.getAttribute('aria-controls')).hidden=option!==button;
+      });
+    });
+  });
+  var requestedAlbum=Array.from(albums).find(function(button){
+    return '#'+button.getAttribute('aria-controls')===location.hash;
+  });
+  if(requestedAlbum) requestedAlbum.click();
+
+  var viewer=document.querySelector('.viewer');
+  var photo=viewer.querySelector('img');
+  var gallery,photoIndex;
+  function movePhoto(step){
+    photoIndex=(photoIndex+step+gallery.length)%gallery.length;
+    var img=gallery[photoIndex];
+    var card=img.closest('.card');
+    var caption=card?card.querySelector('figcaption span').textContent:img.alt;
+    photo.alt=caption;
+    photo.src=img.src;
+    viewer.querySelector('p').textContent=caption+' · '+(photoIndex+1)+' / '+gallery.length;
+  }
+  document.querySelectorAll('.cards,.gal').forEach(function(area){
+    var images=area.querySelectorAll('img');
+    images.forEach(function(img,i){
+      var button=document.createElement('button');
+      button.type='button';
+      button.className='zoom '+img.className;
+      button.setAttribute('aria-label','ขยายภาพ '+img.alt);
+      button.setAttribute('aria-haspopup','dialog');
+      img.className='';
+      img.replaceWith(button);
+      button.appendChild(img);
+      button.addEventListener('click',function(){
+        gallery=images;
+        photoIndex=i;
+        movePhoto(0);
+        viewer.showModal();
+      });
+    });
+  });
+  viewer.querySelector('.close').addEventListener('click',function(){viewer.close();});
+  viewer.addEventListener('click',function(e){if(e.target===viewer) viewer.close();});
+  viewer.querySelector('.prev').addEventListener('click',function(){movePhoto(-1);});
+  viewer.querySelector('.next').addEventListener('click',function(){movePhoto(1);});
+  viewer.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft') movePhoto(-1);
+    if(e.key==='ArrowRight') movePhoto(1);
+  });
+  onSwipe(photo,movePhoto);
+
+  updateHeader();
+})();
+</script>
+</body>
+</html>

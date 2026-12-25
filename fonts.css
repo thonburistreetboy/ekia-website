@@ -1,0 +1,17 @@
+@font-face{font-family:"Noto Sans Thai";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/noto-1.ttf") format("truetype")}
+@font-face{font-family:"Noto Sans Thai";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/noto-2.ttf") format("truetype")}
+:root{
+  --forest:#284B35;
+  --ink:#0D1209;
+  --mint:#E6EFE5;
+  --cream:#F7F2E8;
+  --white:#FFFFFF;
+  --brick:#B65332;
+  --chilli:#D64519;
+  --peach:#FBE9DF;
+  --navy:#18354B;
+  --slate:#42657A;
+  --mist:#A5B9BF;
+  --cloud:#E8EFF0;
+  --body:"Noto Sans Thai",sans-serif;
+}

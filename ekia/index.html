@@ -50,7 +50,9 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 .nav{width:100%;padding-inline:var(--gutter);display:grid;align-items:center;grid-template-columns:1fr auto 1fr;gap:24px}
 .nav{height:var(--header);border-bottom:1px solid var(--line)}
 .logo{display:inline-flex;align-items:center;text-decoration:none;width:fit-content;font:700 17px var(--body);letter-spacing:.1em}
-.logo img{width:80px;height:auto}
+.nav .logo{justify-content:center;min-height:48px}
+.logo img{width:88px;height:auto;aspect-ratio:360/199;object-fit:contain;flex:none}
+img[src$="/ekia-cafe.png"]{object-fit:contain}
 .menu{display:flex;align-items:center;gap:clamp(18px,2vw,36px);font-size:16px}
 .menu a{text-decoration:none;padding:10px 0}
 .menu a[aria-current]{text-decoration:underline;text-underline-offset:.5em}
@@ -96,7 +98,7 @@ h2{font-size:clamp(30px,3.5vw,44px)}
   .hero{--photo-height:clamp(245px,42svh,420px);min-height:0;padding-top:var(--photo-height)}
   .hero>img,.hero::before{width:100%;height:var(--photo-height);top:0;bottom:auto}
   .hero::before{background:linear-gradient(transparent 60%,#0d1209a6)}
-  .hero-body{padding:30px var(--gutter) 36px;width:100%}
+  .hero-body{padding:40px var(--gutter) 52px;width:100%}
   .hero h1{font-size:clamp(36px,10vw,52px);margin:18px 0 4px}
   .motto{margin-bottom:18px}
   .place,.hours{font-size:15px}
@@ -110,8 +112,8 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 @media(max-width:355px){.hero-actions .btn{font-size:14px;padding:0 5px}}
 
 /* sections */
-.pad{padding-block:clamp(72px,6.3vw,104px)}
-#highlights .pad{padding-block:clamp(52px,5vw,88px)}
+.pad{padding-block:clamp(84px,8.5vw,144px)}
+#highlights .pad{padding-block:clamp(72px,7vw,118px)}
 #menu-list .pad{padding-top:48px}
 #menu-list .pad::before{content:"";display:block;height:1px;background:var(--line);margin:-48px 0 48px}
 .head-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;margin-bottom:36px}
@@ -129,7 +131,7 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 .tag{position:absolute;top:20px;left:20px;background:var(--ink);color:var(--mint);font-family:var(--body);font-size:13px;font-weight:700;letter-spacing:.24em;padding:5px 12px}
 .card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
 .card figcaption span:first-child{font-family:var(--body);font-weight:700;font-size:22px}
-.card .price{font-family:var(--body);font-weight:700;font-size:20px;color:var(--forest);white-space:nowrap}
+.card .price{font-family:var(--body);font-weight:400;font-size:17px;color:var(--forest);white-space:nowrap}
 
 /* bats */
 .split{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(36px,5vw,72px)}
@@ -140,11 +142,11 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 .facts small{display:block;font-size:14px;letter-spacing:.04em;color:var(--on-dark-faint)}
 .facts b{font-family:var(--body);font-weight:700;font-size:22px;color:var(--mint)}
 .bats-video{flex:0 1 380px;margin:0 auto;width:100%}
-.bats-video video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink-2)}
+.bats-video video{width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:var(--ink-2)}
 
 /* story */
 .story-img{flex:1 1 420px;overflow:clip}
-.story-img img[src="../img/founders.jpg"]{transform:scale(1.14);transform-origin:bottom center}
+.story-img img[src="../img/founders.jpg"]{transform:scale(1.08);transform-origin:bottom left;object-position:left center}
 .story-img img{width:100%;height:540px;object-fit:cover;object-position:center 30%}
 .story-text{flex:1 1 440px;display:flex;flex-direction:column;gap:20px}
 .story-text p{margin:0;color:var(--text)}
@@ -159,11 +161,11 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 .menu-grid{display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,72px);align-items:flex-start}
 .menu-list{flex:2 1 480px;min-width:0;display:flex;flex-direction:column;gap:48px}
 .group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
-.group-head h3{font-family:var(--body);font-weight:700;font-size:30px}
+.group-head h3{font-family:var(--body);font-weight:700;font-size:clamp(21px,2.3vw,28px)}
 .group-head span{font-size:14px;color:var(--muted)}
-.item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;line-height:1.45;border-bottom:1px dashed var(--line)}
-.item p{margin:0}.item .en{font-family:var(--body);font-weight:700;font-size:21px}.item .th{font-size:16px;color:var(--muted)}
-.item .p{font-family:var(--body);font-weight:700;font-size:18px;color:var(--forest);white-space:nowrap}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:19px 0;line-height:1.6;border-bottom:1px solid var(--line)}
+.item p{margin:0}.item .en{font-family:var(--body);font-weight:400;font-size:clamp(17px,1.5vw,20px)}.item .th{font-size:15px;color:var(--muted)}
+.item .p{font-family:var(--body);font-weight:700;font-size:16px;color:var(--forest);white-space:nowrap}
 .non-coffee{background:var(--forest);color:var(--on-dark);padding:30px 32px;border:1px solid var(--mint);outline:1px solid var(--forest);outline-offset:4px}
 .non-coffee h3{color:var(--on-dark);font-size:24px;margin-bottom:6px}
 .non-coffee p{margin:0;color:var(--on-dark-muted)}
@@ -182,7 +184,7 @@ h2{font-size:clamp(30px,3.5vw,44px)}
   .albums{gap:10px;justify-content:space-between;margin-bottom:18px}
   .albums button{font-size:clamp(13px,3.65vw,16px)}
 }
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
 #cafe{grid-template-columns:repeat(4,minmax(0,1fr))}
 .gal>*{aspect-ratio:4/5}
 .gal img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
@@ -200,7 +202,7 @@ h2{font-size:clamp(30px,3.5vw,44px)}
 .info dd{margin:0;color:var(--on-dark)}
 .visit-img{flex:1 1 440px}
 .visit-img img{width:100%;height:540px;object-fit:cover;object-position:center 48%}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
+
 
 /* Photo viewer */
 .zoom{display:block;position:relative;padding:0;border:none;background:none;width:100%;height:100%;overflow:hidden;cursor:zoom-in;color:var(--on-dark)}
@@ -224,17 +226,13 @@ html:has(.viewer[open]){overflow:hidden}
 .brands .ridge{color:var(--forest);width:112px;margin:0 auto 22px}
 .brands .eyebrow{justify-content:center;margin-bottom:10px;text-transform:none}
 .brands .eyebrow::after{content:"";background:currentColor;height:1px;width:36px}
-.brand-list{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:52px 0 0;padding:38px 0;border-block:1px solid var(--line)}
+.brand-list{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:40px 0 0;padding:0}
 .brand-list a{display:grid;place-items:center;min-height:120px}
 .brand-list a:is(:hover,:focus-visible){box-shadow:inset 0 -3px var(--forest)}
-.brand-list li+li{border-left:1px solid var(--line)}
+
 .brand-list img{width:128px;height:auto}
 .brand-list li:nth-child(2) img{width:86px}
 .brand-list li:last-child img{width:164px}
-footer{background:var(--ink-2);color:var(--on-dark-muted);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-top:46px;padding-bottom:46px}
-footer p{margin:0}
-footer a:hover{color:var(--mint)}
 .mascot{width:145px;padding:18px;background:white;height:auto;margin-bottom:12px}
 .info dd{min-width:0;overflow-wrap:anywhere}
 .info a:hover{color:var(--mint)}
@@ -245,12 +243,14 @@ footer a:hover{color:var(--mint)}
 }
 @media (max-width:960px){
   :root{--header:72px}
-  .nav{grid-template-columns:1fr auto auto;gap:14px}
-  .burger{display:grid;place-items:center;grid-column:3;grid-row:1;margin-right:-8px}
+  .nav{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px}
+  .nav .logo{grid-column:2;grid-row:1;justify-self:center;padding-bottom:4px}
+  .nav .btn{grid-column:3;grid-row:1;white-space:nowrap}
+  .burger{display:grid;place-items:center;grid-column:1;grid-row:1;margin-left:-8px}
   .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:white;padding:8px var(--gutter) 24px;border-bottom:1px solid var(--line-dark);max-height:calc(100dvh - var(--header));overflow:auto}
   .menu.open{display:flex}
   .menu a{padding:14px 0;border-bottom:1px solid var(--line)}
-  .pad{padding-block:60px}
+  .pad{padding-block:76px}
   .story-img img,.visit-img img{height:420px}
   .letters{margin-top:32px}
   .menu-photos{display:grid;grid-template-columns:1fr 1fr}
@@ -260,18 +260,19 @@ footer a:hover{color:var(--mint)}
   .wrap{padding-inline:var(--gutter)}
   .nav .btn{font-size:14px;padding:0 14px;min-height:44px;gap:5px}
   .logo{font-size:18px}
-  .logo img{width:74px}
-  .head-row{margin-bottom:24px;gap:9px}
+  .logo img{width:80px}
+  .head-row{margin-bottom:32px;gap:16px}
   .eyebrow{margin-bottom:12px}
   .hero-actions .btn .icon{width:17px}
-  .cards{gap:26px 14px}
+  .cards{gap:36px 18px}
   .card img{height:60vw}
-  .card figcaption{gap:2px;flex-direction:column;flex:1}
-  .card figcaption span:first-child{font-size:19px;line-height:1.5}
+  .card figcaption{gap:5px;flex-direction:column;flex:1}
+  .card figcaption span:first-child{font-size:17px;line-height:1.5}
   .tag{top:10px;left:10px;font-size:12px}
   .facts{gap:22px}
   .facts b{font-size:18px}
-  .story-img img,.visit-img img{height:min(110vw,420px)}
+  .visit-img img{height:min(110vw,420px)}
+  .story-img img{height:auto;aspect-ratio:1.05}
   .letters div{padding:18px 1px 0}
   .letters b{font-size:clamp(32px,10vw,52px)}
   .letters p{font-size:clamp(11px,3.12vw,18px);margin:6px 0 4px}
@@ -280,17 +281,17 @@ footer a:hover{color:var(--mint)}
   .menu-photos{gap:9px}
   .menu-photos img{height:60vw}
   .info{grid-template-columns:75px minmax(0,1fr);gap:16px 12px}
-  .actions .btn{flex:1 0 100%}
+
   .brand-list{padding:12px 0;margin-top:22px}
   .brand-list a{min-height:80px}
   .brand-list img{width:min(19vw,104px)}
   .brand-list li:nth-child(2) img{width:min(15vw,78px)}
   .brand-list li:last-child img{width:min(23vw,136px)}
-  footer .wrap{flex-direction:column;text-align:center}
 }
 @media (max-width:370px){
   :root{--gutter:16px}
   .nav{gap:7px}
+  .nav .btn{padding-inline:10px}
   .nav .btn .icon{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -299,8 +300,10 @@ footer a:hover{color:var(--mint)}
 }
 
 </style>
+<link rel="stylesheet" href="../footer.css">
+<link rel="stylesheet" href="../edition.css">
 </head>
-<body>
+<body id="page-start" class="cafe">
 
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="pin" viewBox="0 0 24 24">
@@ -328,7 +331,7 @@ footer a:hover{color:var(--mint)}
       <a href="#visit">ติดต่อ</a>
       <a href="#brands">เปลี่ยนแบรนด์</a>
     </div>
-    <a class="btn btn-line" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>ดูแผนที่</a>
+    <div class="tools"><a class="language" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a class="btn btn-line" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span>ดูแผนที่</span></a></div>
   </nav>
 </header>
 
@@ -366,7 +369,7 @@ footer a:hover{color:var(--mint)}
     </div>
     <div class="cards">
       <figure class="card">
-        <div class="ph"><img src="../img/americano.jpg" alt="Iced Americano Shake" loading="lazy"><span class="tag">Signature</span></div>
+        <div class="ph"><img src="../img/americano.jpg" alt="Iced Americano Shake" loading="lazy"></div>
         <figcaption><span>Iced Americano Shake</span><span class="price">70 บาท</span></figcaption>
       </figure>
       <figure class="card">
@@ -387,11 +390,10 @@ footer a:hover{color:var(--mint)}
 
 <section class="paper" id="menu-list">
   <div class="wrap pad">
-    <p class="eyebrow">รายการเครื่องดื่ม</p>
     <h2 style="margin-bottom:32px">เมนูและราคา</h2>
     <div class="menu-grid">
       <div class="menu-list">
-        <div id="menu-groups" style="display:flex;flex-direction:column;gap:30px">
+        <div id="menu-groups" style="display:flex;flex-direction:column;gap:44px">
           <div>
             <div class="group-head"><h3>Signature Coffee</h3><span>เมนูประจำร้าน</span></div>
             <div class="item"><div><p class="en">Iced Americano Shake</p><p class="th">อเมริกาโน่เย็นเขย่า</p></div><p class="p">70 บาท</p></div>
@@ -426,7 +428,7 @@ footer a:hover{color:var(--mint)}
   <div class="wrap pad split">
     <div class="bats-text">
       <img class="mascot" src="../img/ekia-cafe.png" alt="EKIA" width="360" height="199" loading="lazy">
-      <p class="eyebrow">KING OF BAT</p>
+      <p class="eyebrow">KING OF BATS</p>
       <h2>นั่งจิบกาแฟ<br>ดูฝูงค้างคาวบินออกจากถ้ำ</h2>
       <p class="body">ทุกเย็น ฝูงค้างคาวจะบินออกจากถ้ำเป็นสายยาวผ่านท้องฟ้าเหนือหลังคาร้าน นั่งดูได้จากที่นั่งของอี่เกียเลย ไม่ต้องเดินไปไหน</p>
       <div class="facts">
@@ -435,7 +437,7 @@ footer a:hover{color:var(--mint)}
       </div>
     </div>
     <div class="bats-video">
-      <video src="../img/bats.mp4" poster="../img/bats-poster.jpg" muted loop playsinline controls preload="none" aria-label="วิดีโอฝูงค้างคาวบินเป็นสายเหนือภูเขาภูผาม่าน"></video>
+      <video src="../img/bats.mp4?v=2" poster="../img/bats-poster.jpg?v=2" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="บรรยากาศร้าน EKIA วิวภูผาม่าน และฝูงค้างคาวบินผ่านเหนือหลังคาร้าน"></video>
     </div>
   </div>
 </section>
@@ -455,7 +457,7 @@ footer a:hover{color:var(--mint)}
     </div>
     <div class="letters">
       <div><b>E</b><p>Eternity</p><span>ความยั่งยืน</span></div>
-      <div><b>K</b><p>King of Bat</p><span>ราชาค้างคาวแห่งภูผาม่าน</span></div>
+      <div><b>K</b><p>King of Bats</p><span>ราชาค้างคาวแห่งภูผาม่าน</span></div>
       <div><b>I</b><p>Impression</p><span>ความประทับใจ</span></div>
       <div><b>A</b><p>Affection</p><span>ความผูกพัน</span></div>
     </div>
@@ -497,7 +499,7 @@ footer a:hover{color:var(--mint)}
 
 <section class="dark" id="visit">
   <div class="wrap pad split">
-    <div class="visit-text">
+    <div class="visit-text" style="align-items:flex-start">
       <div>
         <p class="eyebrow">ติดต่อและเดินทาง</p>
         <h2>แวะมาที่อี่เกีย</h2>
@@ -509,10 +511,7 @@ footer a:hover{color:var(--mint)}
         <dt>Facebook</dt><dd><a href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">EKIA อี่เกีย</a></dd>
         <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@ekia2567?_r=1&amp;_t=ZS-9BHvVs0csaq">@ekia2567</a></dd>
       </dl>
-      <div class="actions">
-        <a class="btn" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">เปิด Google Maps</a>
-        <a class="btn btn-line" href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">ติดตามบน Facebook</a>
-      </div>
+      <a class="btn map-action" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">เปิด Google Maps</a>
     </div>
     <div class="visit-img"><img src="../img/night-front-terrace.webp" alt="ทางเข้าร้านอี่เกียและม้านั่งไม้ในช่วงเย็น" loading="lazy"></div>
   </div>
@@ -520,8 +519,6 @@ footer a:hover{color:var(--mint)}
 
 <section class="brands" id="brands" aria-labelledby="brands-title">
   <div class="wrap pad">
-    <svg class="ridge" viewBox="0 0 160 55" aria-hidden="true"><use href="#ridge"/></svg>
-    <p class="eyebrow">EKIA group</p>
     <h2 id="brands-title">เลือกแบรนด์</h2>
     <ul class="brand-list">
       <li><a href="#top" aria-current="page" aria-label="EKIA กลับด้านบน"><img src="../img/ekia-cafe.png" alt="EKIA Café" width="360" height="199"></a></li>
@@ -532,11 +529,24 @@ footer a:hover{color:var(--mint)}
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <a class="logo" href="../" aria-label="กลับหน้าแรก EKIA group">THE EKIA GROUP</a>
-    <p>© 2026 EKIA group · ภูผาม่าน ขอนแก่น · ekia.co.th</p>
-    <a href="#top">กลับขึ้นด้านบน ↑</a>
+<footer class="site-end" id="contact">
+  <section class="invitation" aria-labelledby="contact-title">
+    <h2 id="contact-title">อี่เกียเปิดทุกวัน 10.00–22.00 น.</h2>
+    <a href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">เปิดแผนที่อี่เกีย <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </section>
+  <div class="signature">
+    <div class="signature-head">
+      <div>
+        <a class="signature-title" href="../" aria-label="หน้าแรก EKIA group">THE EKIA GROUP</a>
+        <p lang="en">Three Brands. One Home.</p>
+      </div>
+      <nav aria-label="ติดต่อ EKIA group"><a href="tel:0964927579">096 492 7579</a><a href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">Facebook อี่เกีย</a></nav>
+    </div>
+    <div class="signature-base">
+      <small>© 2026 EKIA group · ภูผาม่าน ขอนแก่น</small>
+      
+      <a class="back-top" href="#page-start" aria-label="กลับขึ้นด้านบน"><span>กลับขึ้นด้านบน</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </div>
 </footer>
 

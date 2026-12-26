@@ -16,8 +16,10 @@
 <link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../group.css">
 <script defer src="../group.js"></script>
+<link rel="stylesheet" href="../footer.css">
+<link rel="stylesheet" href="../edition.css">
 </head>
-<body class="sky">
+<body id="page-start" class="sky">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="pin" viewBox="0 0 24 24">
     <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
@@ -43,11 +45,11 @@
         <a href="../vupha/" aria-current="page">VUPHA<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         <a href="../#about">เรื่องราวของเรา<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         <a href="../#brand-stories">เรื่องราวสามแบรนด์<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a href="../#contact">ติดต่อเรา<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#contact">ติดต่อเรา<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </nav>
   </details>
   <a class="group-logo" href="../" aria-label="EKIA group หน้าแรก">THE EKIA GROUP</a>
-  <a class="contact" href="#contact"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span class="label">ติดต่อเรา</span></a>
+  <div class="tools"><a class="language" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a class="contact" href="#contact"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span class="label">ติดต่อเรา</span></a></div>
 </header>
 
 <main>
@@ -62,27 +64,28 @@
   <section class="copy">
       <h2>พบกันที่ภูผาม่าน กุมภาพันธ์ 2027</h2>
       <p class="prose">ชื่อวูผามาจาก Vitchunai &amp; View + Unity + Phu&nbsp;Pha&nbsp;Man<br>สื่อถึงมุมมองของผู้สร้างที่หลอมรวมเป็นหนึ่งเดียวกับธรรมชาติแห่งภูผาม่าน</p>
-      <a class="pill" href="#contact">สอบถามเรื่อง VUPHA <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       <div><a class="back" href="../#brands"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>กลับไปเลือกแบรนด์</a></div>
   </section>
 </main>
 
-<footer>
-  <section class="reach" id="contact" aria-labelledby="contact-title">
-    <div>
-      <p class="kicker">EKIA group</p>
-      <h2 id="contact-title">ติดต่อเรา</h2>
-      <p>ต.ถ้ำค้างคาว อ.ภูผาม่าน จ.ขอนแก่น</p>
-    </div>
-    <div class="channels">
-      <a class="link" href="tel:0964927579"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>096 492 7579</a>
-      <a class="link" href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">Facebook อี่เกีย <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-      <a class="link" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">แผนที่อี่เกีย <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-    </div>
+<footer class="site-end" id="contact">
+  <section class="invitation" aria-labelledby="contact-title">
+    <h2 id="contact-title">อยากรู้จักที่พักวูผาเพิ่มเติมไหม</h2>
+    <a href="tel:0964927579">โทรสอบถามเรื่องที่พัก <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </section>
-  <div class="end">
-    <a href="../">© 2026 EKIA group</a>
-    <nav aria-label="แบรนด์ของเรา"><a href="../ekia/">EKIA</a><a href="../phakhao/">พะเข้า</a><a href="../vupha/" aria-current="page">VUPHA</a></nav>
+  <div class="signature">
+    <div class="signature-head">
+      <div>
+        <a class="signature-title" href="../" aria-label="หน้าแรก EKIA group">THE EKIA GROUP</a>
+        <p lang="en">Three Brands. One Home.</p>
+      </div>
+      <nav aria-label="ติดต่อ EKIA group"><a href="tel:0964927579">096 492 7579</a><a href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">Facebook อี่เกีย</a><a href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">แผนที่อี่เกีย</a></nav>
+    </div>
+    <div class="signature-base">
+      <small>© 2026 EKIA group · ภูผาม่าน ขอนแก่น</small>
+      <nav aria-label="แบรนด์ของเรา"><a href="../ekia/">EKIA</a><a href="../phakhao/">พะเข้า</a><a href="../vupha/" aria-current="page">VUPHA</a></nav>
+      <a class="back-top" href="#page-start" aria-label="กลับขึ้นด้านบน"><span>กลับขึ้นด้านบน</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </div>
 </footer>
 </body>

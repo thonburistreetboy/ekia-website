@@ -16,8 +16,10 @@
 <link rel="stylesheet" href="./fonts.css">
 <link rel="stylesheet" href="./group.css">
 <script defer src="./group.js"></script>
+<link rel="stylesheet" href="./footer.css">
+<link rel="stylesheet" href="./edition.css">
 </head>
-<body class="home">
+<body id="page-start" class="home">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="pin" viewBox="0 0 24 24">
     <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
@@ -47,14 +49,23 @@
     </nav>
   </details>
   <h1><a class="group-logo" href="./" aria-label="EKIA group หน้าแรก">THE EKIA GROUP</a></h1>
-  <a class="contact" href="#contact"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span class="label">ติดต่อเรา</span></a>
+  <div class="tools"><a class="language" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a class="contact" href="#contact"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span class="label">ติดต่อเรา</span></a></div>
 </header>
 
 <main>
   <section class="film" id="film" aria-label="วิดีโอแนะนำสามแบรนด์">
+    <div class="overture">
+      <p class="locale" lang="en">Phu Pha Man, Thailand</p>
+      <h2 lang="en">Three Brands. <i>One Home.</i></h2>
+      <p class="subtitle">สามแบรนด์ หนึ่งภูผาม่าน</p>
+      <a href="#brands" class="to-brands">เลือกแบรนด์ <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
     <div class="cinema">
-      <video src="img/brand-film.mp4" poster="img/film-poster.webp" width="1440" height="810" preload="none" muted playsinline controls
-        aria-label="ค้างคาวน้อยพาไปรู้จัก EKIA พะเข้า และ VUPHA ที่ภูผาม่าน"></video>
+      <video poster="img/film-poster-hd.webp" width="1920" height="1080" preload="none" muted playsinline controls
+        aria-label="ค้างคาวน้อยพาไปรู้จัก EKIA พะเข้า และ VUPHA ที่ภูผาม่าน">
+        <source src="img/brand-film-1080.mp4" media="(min-width: 761px)" type="video/mp4">
+        <source src="img/brand-film.mp4" type="video/mp4">
+      </video>
       <div class="film-controls" hidden>
         <button type="button" class="play" aria-label="เล่นวิดีโอ">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
@@ -75,58 +86,49 @@
             <path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/>
           </svg>
         </button>
-        <a href="#brands" class="to-brands">เลือกแบรนด์ <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+
       </div>
     </div>
   </section>
   <section class="brands" id="brands" aria-labelledby="brands-title">
-    <div class="welcome">
-      <h2 id="brands-title">สามแบรนด์ หนึ่งภูผาม่าน</h2>
-    </div>
+    <h2 id="brands-title" class="sr-only">เลือกแบรนด์</h2>
     <nav class="triptych" aria-label="เลือกแบรนด์">
       <a class="portal ekia" href="ekia/" aria-label="คาเฟ่หน้าถ้ำ EKIA อี่เกีย">
         <span class="landscape"><img class="scene" src="img/ekia-pond-cover.webp" alt="" fetchpriority="high"></span>
         <span class="entrance-name">
           <img src="img/ekia-cafe.png" alt="EKIA Café" width="360" height="199">
-          <span class="enter">คาเฟ่หน้าถ้ำ</span>
-          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          <span class="enter">คาเฟ่หน้าถ้ำ <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
         </span>
       </a>
       <a class="portal phakhao" href="phakhao/" aria-label="ครัวพะเข้า">
         <span class="landscape"><img class="scene" src="img/pha-khao.webp" alt="" fetchpriority="high"></span>
         <span class="entrance-name">
           <img src="img/pha-khao-logo.png" alt="พะเข้า by EKIA" width="360" height="331">
-          <span class="enter">ครัวพะเข้า</span>
-          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          <span class="enter">ครัวพะเข้า <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
         </span>
       </a>
       <a class="portal vupha" href="vupha/" aria-label="เข้าสู่ VUPHA พบกันกุมภาพันธ์ 2027">
         <span class="landscape"><img class="scene" src="img/vupha-cabins.webp" alt="" fetchpriority="high"></span>
         <span class="entrance-name">
           <img src="img/vupha.png" alt="VUPHA — WHERE SILENCE SPEAKS" width="966" height="396">
-          <span class="enter"><span>พบกัน </span>ก.พ. 2027</span>
-          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          <span class="enter"><span>พบกัน </span>ก.พ. 2027 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
         </span>
       </a>
     </nav>
-    <div class="local">
-      <a class="place" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7" aria-label="เปิดแผนที่อี่เกีย ภูผาม่าน ขอนแก่น"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>ภูผาม่าน ขอนแก่น</a>
-    </div>
   </section>
   <section class="story" id="about">
     <img src="img/mountain-window.jpg" alt="วิวภูผาม่านจากที่นั่งริมหน้าต่างอี่เกีย" loading="lazy">
     <div>
       <p class="kicker">เรื่องราวของเรา</p>
-      <h2>จากบ้านไม้ริมบึง<br>ที่ภูผาม่าน</h2>
-      <p class="prose">นิต้าและน้อยเปิดร้านอี่เกียที่ภูผาม่าน จังหวัดขอนแก่น เมื่อวันที่ 1 พฤศจิกายน 2024 จากที่นั่งริมบึง ลูกค้าจิบกาแฟไปพลาง ชมฝูงค้างคาวบินผ่านแนวเขายามเย็นไปพลาง</p>
-      <p class="prose">วันนี้ EKIA group มีสามแบรนด์ในครอบครัวเดียวกัน ทั้งอี่เกีย พะเข้า และ VUPHA</p>
+      <h2>บ้านไม้หลังแรก<br>ที่ภูผาม่าน</h2>
+      <p class="prose">วันที่ 1 พฤศจิกายน 2024 นิต้าและน้อยเปิดร้านอี่เกียที่ภูผาม่าน จากบ้านไม้หลังเล็กที่ชวนคนมานั่งดูค้างคาวยามเย็น วันนี้บ้านของเรามีทั้งคาเฟ่ ครัวพะเข้า และที่พักวูผาที่กำลังจะเปิด</p>
       <a class="link" href="ekia/#story">รู้จักผู้ก่อตั้งอี่เกีย <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </section>
   <section class="stories" id="brand-stories" aria-labelledby="stories-title">
     <header class="origin">
-      <h2 id="stories-title" lang="en">The Story of Three Brands</h2>
-      <p>จากความผูกพันกับบ้านเกิด เราอยากชวนคุณมาจิบกาแฟ กินข้าว และพักสักคืนที่ภูผาม่าน</p>
+      <h2 id="stories-title" lang="en">The Story of <i>Three Brands</i></h2>
+
     </header>
     <ol class="timeline">
       <li style="--tone:var(--forest)">
@@ -136,7 +138,7 @@
             <time datetime="2024-11-01">2024</time>
             <h3>EKIA · ความสงบ</h3>
             <em lang="en">A Place to Slow Down.</em>
-            <p>อี่เกียเริ่มต้นจากกาแฟหนึ่งแก้วริมบึง ที่นี่คุณมีเวลานั่งมองผิวน้ำ จิบกาแฟช้า ๆ แล้วรอดูฝูงค้างคาวบินผ่านแนวเขาตอนเย็น</p>
+            <p>จิบกาแฟหน้าถ้ำ เลือกมุมโปรดริมหน้าต่าง แล้วรอดูฝูงค้างคาวยามเย็น</p>
             <span class="link">แวะที่อี่เกีย <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
           </div>
         </a>
@@ -148,7 +150,7 @@
             <time datetime="2026">2026</time>
             <h3>พะเข้า · ความอบอุ่น</h3>
             <em lang="en">A Place to Share.</em>
-            <p>จากโต๊ะกาแฟ เราขยับมาล้อมวงกินข้าวที่พะเข้า แบ่งกันชิมอาหารท้องถิ่นในถาดสานเหมือนนั่งกินข้าวที่บ้าน</p>
+            <p>ล้อมวงที่โต๊ะพะเข้า แบ่งกันชิมอาหารท้องถิ่นในถาดสานเหมือนนั่งกินข้าวที่บ้าน</p>
             <span class="link">รู้จักครัวพะเข้า <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
           </div>
         </a>
@@ -160,35 +162,33 @@
             <time datetime="2027-02">2027</time>
             <h3>VUPHA · ใกล้ชิดธรรมชาติ</h3>
             <em lang="en">Where Silence Speaks.</em>
-            <p>สำหรับคนที่อยากอยู่ต่ออีกคืน วูผาชวนคุณพักท่ามกลางความเงียบของภูผาม่าน แล้วตื่นมาพบแสงเช้าเหนือแนวเขา</p>
+            <p>พักอีกคืนท่ามกลางความเงียบของภูผาม่าน แล้วตื่นมาพบแสงเช้าเหนือแนวเขา</p>
             <span class="link">พบกันกุมภาพันธ์ 2027 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
           </div>
         </a>
       </li>
     </ol>
-    <div class="story-end">
-      <strong lang="en">Three Brands. One Home.</strong>
-      <p>สามแบรนด์ หนึ่งบ้านเกิด · ภูผาม่าน ขอนแก่น</p>
-    </div>
   </section>
 </main>
 
-<footer>
-  <section class="reach" id="contact" aria-labelledby="contact-title">
-    <div>
-      <p class="kicker">EKIA group</p>
-      <h2 id="contact-title">ติดต่อเรา</h2>
-      <p>ต.ถ้ำค้างคาว อ.ภูผาม่าน จ.ขอนแก่น</p>
-    </div>
-    <div class="channels">
-      <a class="link" href="tel:0964927579"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>096 492 7579</a>
-      <a class="link" href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">Facebook อี่เกีย <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-      <a class="link" href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">แผนที่อี่เกีย <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-    </div>
+<footer class="site-end" id="contact">
+  <section class="invitation" aria-labelledby="contact-title">
+    <h2 id="contact-title">แวะมาหาเราที่ภูผาม่าน</h2>
+    <a href="https://maps.app.goo.gl/LUoCNs6GcVM7zhBQ7">เปิดแผนที่อี่เกีย <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </section>
-  <div class="end">
-    <a href="./">© 2026 EKIA group</a>
-    <nav aria-label="แบรนด์ของเรา"><a href="./ekia/">EKIA</a><a href="./phakhao/">พะเข้า</a><a href="./vupha/">VUPHA</a></nav>
+  <div class="signature">
+    <div class="signature-head">
+      <div>
+        <a class="signature-title" href="./" aria-label="หน้าแรก EKIA group">THE EKIA GROUP</a>
+        <p lang="en">Three Brands. One Home.</p>
+      </div>
+      <nav aria-label="ติดต่อ EKIA group"><a href="tel:0964927579">096 492 7579</a><a href="https://www.facebook.com/share/19jM9xjxrV/?mibextid=wwXIfr">Facebook อี่เกีย</a></nav>
+    </div>
+    <div class="signature-base">
+      <small>© 2026 EKIA group · ภูผาม่าน ขอนแก่น</small>
+      <nav aria-label="แบรนด์ของเรา"><a href="./ekia/">EKIA</a><a href="./phakhao/">พะเข้า</a><a href="./vupha/">VUPHA</a></nav>
+      <a class="back-top" href="#page-start" aria-label="กลับขึ้นด้านบน"><span>กลับขึ้นด้านบน</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </div>
 </footer>
 </body>
